@@ -1,0 +1,7 @@
+{
+    "name": "Mock Multiplayer Matchmaking",
+    "author": "Maverick",
+    "version": "1.2-beta",
+    "type": "ui",
+    "description": "Find a Match and Quick Play start offline matches against bots, with a map vote between matches. Matches keep rolling until you leave the lobby, and friends can join from the Kronos friends list to play co-op. Settings: the SETTINGS block at the top of lua\\mp_matchmaking_post.lua."
+}
